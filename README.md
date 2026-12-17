@@ -21,7 +21,7 @@ Active Directory Home Lab is a virtual environment built using VirtualBox to sim
 
 <p align="center">
 Change Directory Permission: <br/>
-<img src="https://imgur.com/VUyEl4e.png" height="80%" width="80%" border= 2px alt="Change Directory Permission"/>
+<img src="https://imgur.com/VUyEl4e.png" height="80%" width="80%" style="border: 5px solid red;" alt="Change Directory Permission"/>
 <br />
 <br />
 Change File Permission on Hidden Files:  <br/>
